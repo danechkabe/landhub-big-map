@@ -4241,6 +4241,12 @@
     "local_path": "assets/generated-photos/3db49a17ea9781d7-1000-5508135a56a9a2aaf9072570.jpg",
     "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/129613f4-008d-48a5-aac3-54dd094ea48c/land_plan_3223186601_01_022_0003_1fc1a975.png"
   },
+  "55362b8fd389cdb08bc31f8a": {
+    "cache_key": "55362b8fd389cdb08bc31f8a",
+    "created_at": "2026-11-29T00:53:27.572395Z",
+    "local_path": "assets/generated-photos/36549a17ea978100-0-55362b8fd389cdb08bc31f8a.jpg",
+    "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/13241f79-42b2-4a9a-8e1a-e3da69fe1b89/kadastr-map.png"
+  },
   "5550199a85dc6ce926060afe": {
     "cache_key": "5550199a85dc6ce926060afe",
     "created_at": "2026-05-22T08:03:04.317413Z",
