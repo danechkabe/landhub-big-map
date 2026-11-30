@@ -6461,6 +6461,12 @@
     "local_path": "assets/generated-photos/3e349a17ea978158-9-8102cd6b84b88e0976f5d9e2.jpg",
     "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/3ff69c7e-abb7-49e4-8b2f-ffaa95b3e781/landhub-photo-9.jpg"
   },
+  "810a6cc69c1cb3333b198e51": {
+    "cache_key": "810a6cc69c1cb3333b198e51",
+    "created_at": "2026-11-30T14:28:27.312360Z",
+    "local_path": "assets/generated-photos/42849a17ea978180-0-810a6cc69c1cb3333b198e51.jpg",
+    "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/042e5cc3-179e-4496-b865-71b02a67bc69/8017606278_41d0337c2bc14641.jpg"
+  },
   "810be93e209fbcb942ac51eb": {
     "cache_key": "810be93e209fbcb942ac51eb",
     "created_at": "2026-05-24T10:53:02.905306Z",
@@ -8920,6 +8926,12 @@
     "created_at": "2026-08-17T23:37:38.227136Z",
     "local_path": "assets/generated-photos/32d49a17ea9781b3-1000-b35cd8f8b00fb24f9917da25.jpg",
     "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/a1574a15-e09d-4925-aecf-1cecad09307a/3210945900_01_086_7670_32d49a17.png"
+  },
+  "b38c20f3fe683a9e6fabf989": {
+    "cache_key": "b38c20f3fe683a9e6fabf989",
+    "created_at": "2026-11-30T14:28:27.561568Z",
+    "local_path": "assets/generated-photos/42849a17ea978180-1000-b38c20f3fe683a9e6fabf989.jpg",
+    "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/15edd580-bd36-4f01-9930-0248dcf42172/land_plan_3222485501_01_009_5025_fe6e3065.png"
   },
   "b39d4468bcc9442ae29a9aed": {
     "cache_key": "b39d4468bcc9442ae29a9aed",
