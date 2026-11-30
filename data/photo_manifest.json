@@ -839,6 +839,12 @@
     "local_path": "assets/generated-photos/3ec49a17ea97810d-3-1023a6ce03d80159ace3c1e8.jpg",
     "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/ca613411-bfc6-4d64-969a-e8c57b62f4c9/landhub-photo-3.jpg"
   },
+  "10395383ca9a7a9269fc555e": {
+    "cache_key": "10395383ca9a7a9269fc555e",
+    "created_at": "2026-11-30T18:32:17.454792Z",
+    "local_path": "assets/generated-photos/42849a17ea9781dd-1000-10395383ca9a7a9269fc555e.jpg",
+    "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/d0fa05eb-c662-45fd-a260-dbad9759cad3/land_plan_3221480501_01_034_0047_fb639c51.png"
+  },
   "10400dfd3f801d2d180c6ce7": {
     "cache_key": "10400dfd3f801d2d180c6ce7",
     "created_at": "2026-11-09T19:08:22.624092Z",
@@ -2987,6 +2993,12 @@
     "local_path": "assets/generated-photos/36349a17ea978192-0-398d3b989af7edc92e473a7b.jpg",
     "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/fb61bb52-d089-44a1-98fb-9a097c1facf1/kadastr-map.png"
   },
+  "3994853fe090afcf635846e9": {
+    "cache_key": "3994853fe090afcf635846e9",
+    "created_at": "2026-11-30T18:32:49.411844Z",
+    "local_path": "assets/generated-photos/42449a17ea9781db-0-3994853fe090afcf635846e9.jpg",
+    "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/f621136d-f896-40d9-a616-a70c981089ae/7264488860_970f88703ab348d0.jpg"
+  },
   "39b7431df8a42572f8619cd9": {
     "cache_key": "39b7431df8a42572f8619cd9",
     "created_at": "2026-07-31T15:36:00.371435Z",
@@ -3070,6 +3082,12 @@
     "created_at": "2026-05-25T10:49:22.578276Z",
     "local_path": "assets/generated-photos/36b49a17ea9781dd-0-3af6d5e9b662cc9385ba5357.jpg",
     "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/f466229c-b8ba-4fab-9175-f871be69c405/7264488860_b40678eb46734c98.png"
+  },
+  "3b08e7375c117b0e2779c46c": {
+    "cache_key": "3b08e7375c117b0e2779c46c",
+    "created_at": "2026-11-30T18:32:49.778404Z",
+    "local_path": "assets/generated-photos/42449a17ea9781db-1000-3b08e7375c117b0e2779c46c.jpg",
+    "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/d92b014a-aaac-4e83-9887-ac8aa8e96a78/land_plan_3222755401_01_001_0003_af1455c0.png"
   },
   "3b1ba5c326a6561e5a2c649c": {
     "cache_key": "3b1ba5c326a6561e5a2c649c",
@@ -3934,6 +3952,12 @@
     "created_at": "2026-09-03T08:10:29.978258Z",
     "local_path": "assets/generated-photos/3d049a17ea9781a9-1000-4f96c4d0519773057251f744.jpg",
     "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/02001b16-0720-4c2d-9165-e08eaee1a30c/land_plan_3223181001_01_019_0019_8d0a98fc.png"
+  },
+  "4faf289b10eeba9f333055ac": {
+    "cache_key": "4faf289b10eeba9f333055ac",
+    "created_at": "2026-11-30T18:32:19.009536Z",
+    "local_path": "assets/generated-photos/42549a17ea978103-0-4faf289b10eeba9f333055ac.jpg",
+    "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/26e60f24-c38a-4ad5-ba8f-d1b52fd08c14/7264488860_a13911cccd5f4512.jpg"
   },
   "4fc7cc3498197f73d2fbf72c": {
     "cache_key": "4fc7cc3498197f73d2fbf72c",
@@ -10714,6 +10738,12 @@
     "created_at": "2026-08-29T20:28:49.032824Z",
     "local_path": "assets/generated-photos/3cb49a17ea978104-1000-d72e28d4e8d52939e73ca834.jpg",
     "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/a75093e0-2daa-4f64-96d5-a9317adede7d/land_plan_3221480201_01_056_0024_6a3cdaf8.png"
+  },
+  "d769f8fe1c14e36d400852b1": {
+    "cache_key": "d769f8fe1c14e36d400852b1",
+    "created_at": "2026-11-30T18:32:17.141626Z",
+    "local_path": "assets/generated-photos/42849a17ea9781dd-0-d769f8fe1c14e36d400852b1.jpg",
+    "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/35e5163d-5f83-4a4e-a835-dc3c1b9b3701/7264488860_428c586c888d4c28.jpg"
   },
   "d771c2cecf3b911d44afc9f6": {
     "cache_key": "d771c2cecf3b911d44afc9f6",
