@@ -135,6 +135,14 @@ function formatDistanceForSite(value) {
   return `${Math.floor(distance / 5) * 5} км`;
 }
 
+// "до Києва" in Notion is the driving distance to the nearest metro station when "Станція метро" is set
+function formatMetroDistance(value) {
+  const raw = String(value ?? "").replace(",", ".");
+  const match = raw.match(/\d+(?:\.\d+)?/);
+  if (!match) return String(value || "—");
+  return `${Math.round(Number(match[0]))} км`;
+}
+
 function formatParcelCount(count) {
   const value = Math.abs(Number(count) || 0);
   const lastTwo = value % 100;
@@ -321,7 +329,9 @@ function panelMarkup(item) {
         ${detailRow("ID Ділянки", item.parcel_id)}
         ${detailRow("Площа", item.area)}
         ${purposeRows(item)}
-        ${detailRow("До Києва", formatDistanceForSite(item.distance_to_kyiv))}
+        ${item.metro_station
+          ? detailRow(`До м. ${item.metro_station}`, formatMetroDistance(item.distance_to_kyiv))
+          : detailRow("До Києва", formatDistanceForSite(item.distance_to_kyiv))}
       </div>
       <div class="price-card">
         <span>Ціна</span>

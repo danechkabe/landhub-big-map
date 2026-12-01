@@ -336,6 +336,7 @@ def normalize_page(
         "area_1": extract_rich_text(properties.get("Площа ділянки 1")).strip(),
         "area_2": extract_rich_text(properties.get("Площа ділянки 2")).strip(),
         "distance_to_kyiv": (extract_rich_text(properties.get("до Києва")) or "—").strip(),
+        "metro_station": extract_property_text(properties.get("Станція метро")).strip(),
         "photo_url": main_photo_url,
         "extra_photo_urls": extra_photo_urls,
         "photo_urls": photo_urls,
