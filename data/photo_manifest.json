@@ -5291,6 +5291,12 @@
     "local_path": "assets/generated-photos/3c949a17ea97813e-5-69d12e507e3c31b626c3c34c.jpg",
     "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/2530eb1e-4852-4fba-a8cc-a8cf71895238/landhub-photo-5.jpg"
   },
+  "6a0ab84e92c057198f84c833": {
+    "cache_key": "6a0ab84e92c057198f84c833",
+    "created_at": "2026-12-22T04:29:27.836405Z",
+    "local_path": "assets/generated-photos/36649a17ea978109-0-6a0ab84e92c057198f84c833.jpg",
+    "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/e48ee7f4-37a5-408e-bc4f-f6f7c2a96a2b/kadastr-map.png"
+  },
   "6a1171c82e1c39b74ec575fc": {
     "cache_key": "6a1171c82e1c39b74ec575fc",
     "created_at": "2026-10-27T11:36:22.572500Z",
