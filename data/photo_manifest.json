@@ -4439,6 +4439,12 @@
     "local_path": "assets/generated-photos/39849a17ea9781d3-1000-5753ff3a400d639196a148aa.jpg",
     "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/abafd25c-79c5-4d7e-a38f-027632c85b25/3223182001_01_001_0001_39849a17.png"
   },
+  "5755f920e0f47c904e77eb88": {
+    "cache_key": "5755f920e0f47c904e77eb88",
+    "created_at": "2026-12-22T04:39:29.211765Z",
+    "local_path": "assets/generated-photos/36349a17ea978125-0-5755f920e0f47c904e77eb88.jpg",
+    "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/9e370d79-1775-4de1-9d9d-1b95fbd4da3c/kadastr-map.png"
+  },
   "577fcfa71a41ab35437b9a76": {
     "cache_key": "577fcfa71a41ab35437b9a76",
     "created_at": "2026-08-17T23:06:58.946331Z",
@@ -8141,6 +8147,12 @@
     "local_path": "assets/generated-photos/30c49a17ea978067-1-a088d96425d3325a027dd624.jpg",
     "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/772dc666-7da0-4db5-a49b-9d60925b29d8/drive-18jEJnSdOVPYQ_bekGN_RFP2NAFOt-sIT.jpg"
   },
+  "a0c3e16eabe189b6f26e42c5": {
+    "cache_key": "a0c3e16eabe189b6f26e42c5",
+    "created_at": "2026-12-22T04:39:30.509114Z",
+    "local_path": "assets/generated-photos/36349a17ea978198-0-a0c3e16eabe189b6f26e42c5.jpg",
+    "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/6c93296f-69d2-4a07-a5ae-d1346c42ce04/kadastr-map.png"
+  },
   "a0d6b3c703ba34193baa37cf": {
     "cache_key": "a0d6b3c703ba34193baa37cf",
     "created_at": "2026-10-25T18:47:35.915800Z",
@@ -10558,6 +10570,12 @@
     "created_at": "2026-08-19T17:03:29.057621Z",
     "local_path": "assets/generated-photos/3c149a17ea9781b8-3-d0af6de57d3cbd18e73c0dc2.jpg",
     "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/f17dccaf-b1fe-49ed-bb74-b5db968e4094/landhub-photo-3.jpg"
+  },
+  "d10160a5bcab37bcd08a2851": {
+    "cache_key": "d10160a5bcab37bcd08a2851",
+    "created_at": "2026-12-22T04:39:27.917616Z",
+    "local_path": "assets/generated-photos/36349a17ea9781b6-0-d10160a5bcab37bcd08a2851.jpg",
+    "source_url_stable": "https://prod-files-secure.s3.us-west-2.amazonaws.com/6c449a17-ea97-8189-ad8c-00037b40b8d5/a4bea068-3997-4fd8-ba1d-48ffc97116d1/kadastr-map.png"
   },
   "d12099ec5a9c5e6be90fb3bb": {
     "cache_key": "d12099ec5a9c5e6be90fb3bb",
